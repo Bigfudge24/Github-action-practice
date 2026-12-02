@@ -1,13 +1,10 @@
-#again adding comment
-from flask import Flask, render_template
-app = Flask(__name__)
+def add(a: int, b: int) -> int:
+    return a + b
 
 
-@app.route('/')
-def hello_world():
-    return render_template('index.html')
+def health_status() -> dict[str, str]:
+    return {"status": "ok", "service": "todo-practice-api"}
 
 
-@app.route('/health')
-def health():
-    return 'Server is up and running'
+if __name__ == "__main__":
+    print(health_status())
