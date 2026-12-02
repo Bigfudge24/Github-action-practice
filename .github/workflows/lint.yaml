@@ -9,3 +9,7 @@ jobs:
     steps:
       - name: "Checkout the code"
         uses: actions/checkout@v7
+      - name: ruff-action
+        uses: astral-sh/ruff-action@v4.1.0
+        
+        
