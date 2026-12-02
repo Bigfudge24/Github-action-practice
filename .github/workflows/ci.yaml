@@ -6,7 +6,13 @@ on:
       - main
 
 jobs:
+  code-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: ruff-action
+        uses: astral-sh/ruff-action@v4.1.0
   Build-and-Push:
+    needs: code-lint
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
