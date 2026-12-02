@@ -1,0 +1,2 @@
+# Github-action-practice
+This repo is for practicing github actions
